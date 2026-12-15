@@ -1,73 +1,153 @@
 
-<!-- kushaljk11 / profile -->
+<!-- Profile introduction -->
 
-<sub>✳ &nbsp; independent developer &nbsp; / &nbsp; nepal</sub>
+<div align="center">
 
-# hey, i'm kushal jamarkattel.
+# Kushal Jamarkattel
 
-<a href="https://kushaljamarkattel.com.np">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3200&pause=1600&color=8B949E&width=480&height=32&lines=i+design.+i+develop.+i+ship.;full-stack+engineering.;thoughtful+ui%2Fux." alt="full-stack engineering and thoughtful ui/ux" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=3500&pause=1500&color=8B949E&center=true&vCenter=true&width=500&height=40&lines=Full-Stack+Developer;UI%2FUX+Designer;From+Concept+to+Production." alt="Full-Stack Developer and UI/UX Designer" />
 
-full-stack developer with an eye for ui/ux. i build digital products with equal attention to how they work and how they feel.
+Building digital products that balance functionality,  
+performance and thoughtful design.
 
-[portfolio ↗](https://kushaljamarkattel.com.np)
-&nbsp; / &nbsp;
-[linkedin ↗](https://www.linkedin.com/in/kushal-jamarkattel-72639a330/)
-&nbsp; / &nbsp;
-[email ↗](mailto:kushal@kushaljamarkattel.com.np)
+<sub>Based in Nepal · Open to opportunities</sub>
 
----
+<br/>
 
-## 01 / selected work
+[Portfolio](https://kushaljamarkattel.com.np)
+&nbsp; • &nbsp;
+[LinkedIn](https://www.linkedin.com/in/kushal-jamarkattel-72639a330/)
+&nbsp; • &nbsp;
+[Email](mailto:kushal@kushaljamarkattel.com.np)
 
-<sub>web experiences · 06</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=header" width="100%" alt="" />
 
-| project | focus | visit |
-| :--- | :--- | :---: |
-| **udaan tech solution** | technology & business | [↗](https://udaantechsolution.com/) |
-| **gym udaan** | fitness & wellness | [↗](https://www.gymudaan.com/) |
-| **riwaaj event** | events & experiences | [↗](https://www.riwaajevent.com/) |
-| **unique dental house** | healthcare | [↗](https://uniquedentalhouse.vercel.app/) |
-| **planet infosys** | information technology | [↗](https://planetinfosys.vercel.app/) |
-| **rubina & chharmendeo** | personal web experience | [↗](https://rubina-and-chharmendeo.vercel.app/) |
+</div>
 
-<sub>applications & systems · 04</sub>
+<!-- Expertise -->
 
-| project | description | stack |
-| :--- | :--- | :--- |
-| **[baadfaad ↗](https://baadfaad.vercel.app/)** | bill splitting | `mern` |
-| **[easykotha ↗](https://easykotha.vercel.app/)** | social discussions | `pern` `typescript` |
-| **[haatbazar ↗](https://haatbazar.vercel.app/)** | farmer marketplace | `mern` |
-| **[jk gym ↗](https://github.com/kushaljk11/JK-Gym)** | gym management | `react` `node` `mysql` |
+## What I do
 
-<sub>[all repositories ↗](https://github.com/kushaljk11?tab=repositories)</sub>
-
----
-
-## 02 / the stack
-
-| layer | toolkit |
+| Full-stack engineering | UI/UX design |
 | :--- | :--- |
-| design & frontend | <img height="30" src="https://skillicons.dev/icons?i=figma,react,nextjs,ts,tailwind&theme=dark" alt="figma, react, next.js, typescript, tailwind css" /> |
-| backend & data | <img height="30" src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql&theme=dark" alt="node.js, express, postgresql, mongodb, mysql" /> |
-| workflow | <img height="30" src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&theme=dark" alt="git, github, docker, postman, vercel" /> |
+| Scalable web applications | User-centered interfaces |
+| Backend architecture & APIs | Wireframing & prototyping |
+| Database design & integration | Responsive visual systems |
+| Maintainable application logic | Interaction design |
 
-<details>
-<summary>under the hood</summary>
+<!-- Technology stack -->
 
-- design — visual hierarchy, responsive layouts, interaction design
-- engineering — reusable components, clean architecture, rest apis
-- data — relational and document databases
+## Technologies & tools
 
-</details>
+<table>
+  <tr>
+    <td align="left" width="190">
+      <b>Frontend</b><br/>
+      <sub>Interfaces & experiences</sub>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind&theme=dark" height="36" alt="React, Next.js, TypeScript, Tailwind CSS"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left">
+      <b>Backend</b><br/>
+      <sub>Logic & architecture</sub>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="36" alt="Node.js, Express"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left">
+      <b>Database</b><br/>
+      <sub>Storage & persistence</sub>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" height="36" alt="PostgreSQL, MongoDB, MySQL"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left">
+      <b>Design</b><br/>
+      <sub>Research & prototyping</sub>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=figma&theme=dark" height="36" alt="Figma"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="left">
+      <b>Workflow</b><br/>
+      <sub>Development & delivery</sub>
+    </td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&theme=dark" height="36" alt="Git, GitHub, Docker, Postman, Vercel"/>
+    </td>
+  </tr>
+</table>
+
+<!-- Project showcase -->
+
+## Selected work
+
+A collection of digital experiences and full-stack applications.
+
+#### 01 — Websites & digital experiences
+
+| Project | Category | Explore |
+| :--- | :--- | :---: |
+| **Udaan Tech Solution** | Technology & business | [Visit ↗](https://udaantechsolution.com/) |
+| **Gym Udaan** | Fitness & wellness | [Visit ↗](https://www.gymudaan.com/) |
+| **Riwaaj Event** | Events & experiences | [Visit ↗](https://www.riwaajevent.com/) |
+| **Unique Dental House** | Healthcare | [Visit ↗](https://uniquedentalhouse.vercel.app/) |
+| **Planet Infosys** | Information technology | [Visit ↗](https://planetinfosys.vercel.app/) |
+| **Rubina & Chharmendeo** | Personal web experience | [Visit ↗](https://rubina-and-chharmendeo.vercel.app/) |
+
+#### 02 — Applications & systems
+
+| Project | Description | Technology | Explore |
+| :--- | :--- | :--- | :---: |
+| **BaadFaad** | Bill splitting platform | `MERN` | [Visit ↗](https://baadfaad.vercel.app/) |
+| **EasyKotha** | Social discussion platform | `PERN` `TypeScript` | [Visit ↗](https://easykotha.vercel.app/) |
+| **HaatBazar** | Farmer marketplace | `MERN` | [Visit ↗](https://haatbazar.vercel.app/) |
+| **JK Gym** | Gym management system | `React` `Node.js` `MySQL` | [Code ↗](https://github.com/kushaljk11/JK-Gym) |
+
+<div align="right">
+  <sub>
+    <a href="https://github.com/kushaljk11?tab=repositories">Explore all repositories →</a>
+  </sub>
+</div>
+
+<!-- Development philosophy -->
+
+## Behind every build
+
+<div align="center">
+
+`Discover` → `Design` → `Develop` → `Deploy` → `Refine`
+
+<sub>From the first wireframe to the final deployment.</sub>
+
+</div>
+
+<!-- Contact -->
 
 ---
 
-**good design. clean code.**
+<div align="center">
 
-open to internships, junior developer roles and open-source collaborations.
+### Have something interesting in mind?
 
-[let's build something ↗](mailto:kushal@kushaljamarkattel.com.np)
+Open to development opportunities, creative projects  
+and meaningful collaborations.
 
-<sub>designed & developed in nepal · kushal jamarkattel</sub>
+[**Let's connect ↗**](mailto:kushal@kushaljamarkattel.com.np)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=2&section=footer" width="100%" alt="" />
+
+<sub>Designed with intention. Developed with purpose.</sub>
+
+</div>
