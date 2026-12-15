@@ -1,292 +1,215 @@
 
-<!-- KUSHAL JAMARKATTEL / PERSONAL DEVELOPMENT SPACE -->
+<!-- ═══════════ KUSHAL JAMARKATTEL ═══════════ -->
 
-<table width="100%">
+<div align="center">
+
+<sub>DESIGN-DRIVEN DEVELOPMENT · NEPAL</sub>
+
+# KUSHAL JAMARKATTEL
+
+<a href="https://kushaljamarkattel.com.np">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=25&duration=3500&pause=1800&color=8B949E&center=true&vCenter=true&width=600&height=50&lines=Full-Stack+Developer;UI%2FUX+Enthusiast;Engineering+meets+Design." alt="Full-Stack Developer and UI/UX Enthusiast" />
+</a>
+
+Building digital experiences where engineering, usability  
+and thoughtful design come together.
+
+<br/>
+
+[**Portfolio ↗**](https://kushaljamarkattel.com.np)
+&nbsp;&nbsp; · &nbsp;&nbsp;
+[**LinkedIn ↗**](https://www.linkedin.com/in/kushal-jamarkattel-72639a330/)
+&nbsp;&nbsp; · &nbsp;&nbsp;
+[**Email ↗**](mailto:kushal@kushaljamarkattel.com.np)
+
+<br/>
+
+`27° N · NEPAL` &nbsp; / &nbsp; `OPEN TO OPPORTUNITIES`
+
+</div>
+
+<br/>
+
+---
+
+<sub>01 — THE INTERSECTION</sub>
+
+## Design meets engineering.
+
+<table>
   <tr>
-    <td align="left">
-      <code>KJ / DIGITAL WORKSPACE</code>
+    <td width="50%" valign="top">
+      <sub>01 / ENGINEERING</sub>
+      <h3>Behind the interface.</h3>
+      Scalable applications, clean architecture,
+      structured APIs and reliable systems.
     </td>
-    <td align="right">
-      <code>🟢 AVAILABLE FOR WORK</code>
+    <td width="50%" valign="top">
+      <sub>02 / EXPERIENCE</sub>
+      <h3>Beyond the interface.</h3>
+      Thoughtful interactions, intuitive workflows,
+      visual consistency and human-centered design.
     </td>
   </tr>
 </table>
 
-<br />
-
-# Kushal Jamarkattel.
-
-### Building things that make sense.
-
-Full-stack developer based in Nepal.
-I turn everyday problems into thoughtful digital experiences
-through clean engineering, intuitive interfaces, and scalable systems.
-
-[Explore my portfolio ↗](https://kushaljamarkattel.com.np)
-&nbsp; · &nbsp;
-[Start a conversation ↗](mailto:kushal@kushaljamarkattel.com.np)
-
-<br />
+<br/>
 
 ---
 
-<sub>01 / THE DEVELOPER</sub>
+<sub>02 — DIGITAL CRAFT</sub>
 
-## Behind the code.
+## My toolkit.
 
-```typescript
-const kushal = {
-  location: "Nepal",
-  role: "Full-Stack Developer",
-  focus: [
-    "Clean Architecture",
-    "Thoughtful Interfaces",
-    "Scalable Applications"
-  ],
-  philosophy: "Make it work. Make it clear. Make it matter.",
-  availability: ["Internships", "Junior Roles", "Collaboration"]
-};
+<div align="center">
+
+<sub>INTERFACE & EXPERIENCE</sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,figma&theme=dark" alt="React, Next.js, TypeScript, Tailwind CSS, Figma" />
+
+<br/><br/>
+
+<sub>LOGIC & ARCHITECTURE</sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql&theme=dark" alt="Node.js, Express, PostgreSQL, MongoDB, MySQL" />
+
+<br/><br/>
+
+<sub>DEVELOPMENT & DELIVERY</sub>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&theme=dark" alt="Git, GitHub, Docker, Postman, Vercel" />
+
+</div>
+
+<br/>
+
+---
+
+<sub>03 — PROJECT INDEX</sub>
+
+## Built with purpose.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>001 / FINTECH</sub>
+      <h3>BaadFaad ↗</h3>
+      Shared expenses, made simple.
+      <br/><br/>
+      <code>MERN</code> <code>REST API</code>
+      <br/><br/>
+      <a href="https://baadfaad.vercel.app/">
+        <b>Explore project →</b>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>002 / SOCIAL</sub>
+      <h3>EasyKotha ↗</h3>
+      A digital space for conversations.
+      <br/><br/>
+      <code>PERN</code> <code>TypeScript</code>
+      <br/><br/>
+      <a href="https://easykotha.vercel.app/">
+        <b>Explore project →</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>003 / COMMERCE</sub>
+      <h3>HaatBazar ↗</h3>
+      Connecting farmers with local markets.
+      <br/><br/>
+      <code>MERN</code> <code>Express</code>
+      <br/><br/>
+      <a href="https://haatbazar.vercel.app/">
+        <b>Explore project →</b>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <sub>004 / MANAGEMENT</sub>
+      <h3>JK Gym ↗</h3>
+      Simplifying everyday fitness operations.
+      <br/><br/>
+      <code>React</code> <code>Node.js</code>
+      <code>MySQL</code>
+      <br/><br/>
+      <a href="https://github.com/kushaljk11/JK-Gym">
+        <b>Explore repository →</b>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="right">
+
+[View all repositories ↗](https://github.com/kushaljk11?tab=repositories)
+
+</div>
+
+<br/>
+
+---
+
+<sub>04 — THE PROCESS</sub>
+
+## From concept to creation.
+
+<div align="center">
+
+```text
+   01          02          03          04          05
+ DISCOVER ── DESIGN ── ARCHITECT ── DEVELOP ── REFINE
 ```
 
-I enjoy understanding how things work, questioning how they could
-work better, and building solutions that bridge the gap between
-technical complexity and human simplicity.
+<sub>Understand the problem. Design the experience. Engineer the solution.</sub>
 
-<br />
+</div>
 
----
-
-<sub>02 / SELECTED WORK</sub>
-
-## From ideas to interfaces.
-
-A collection of projects built around real-world problems.
-
-<table>
-  <tr>
-    <td width="8%" valign="top">
-      <h3>01</h3>
-    </td>
-    <td width="72%" valign="top">
-      <h3>BaadFaad</h3>
-      <p>Shared expenses, simplified.</p>
-      <p>A bill-splitting platform designed to make managing
-      group expenses less complicated.</p>
-      <code>MongoDB</code>
-      <code>Express</code>
-      <code>React</code>
-      <code>Node.js</code>
-    </td>
-    <td width="20%" align="right" valign="top">
-      <a href="https://baadfaad.vercel.app/">Explore ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>02</h3>
-    </td>
-    <td valign="top">
-      <h3>EasyKotha</h3>
-      <p>Good conversations start somewhere.</p>
-      <p>A social discussion platform that brings people
-      together through digital conversations.</p>
-      <code>PostgreSQL</code>
-      <code>Express</code>
-      <code>React</code>
-      <code>Node.js</code>
-      <code>TypeScript</code>
-    </td>
-    <td align="right" valign="top">
-      <a href="https://easykotha.vercel.app/">Explore ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>03</h3>
-    </td>
-    <td valign="top">
-      <h3>HaatBazar</h3>
-      <p>Bringing local markets closer.</p>
-      <p>A digital marketplace connecting farmers
-      with customers through technology.</p>
-      <code>MongoDB</code>
-      <code>Express</code>
-      <code>React</code>
-      <code>Node.js</code>
-    </td>
-    <td align="right" valign="top">
-      <a href="https://haatbazar.vercel.app/">Explore ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>04</h3>
-    </td>
-    <td valign="top">
-      <h3>JK Gym</h3>
-      <p>Better systems for healthier routines.</p>
-      <p>A management system designed to simplify
-      everyday gym operations.</p>
-      <code>React</code>
-      <code>Node.js</code>
-      <code>MySQL</code>
-    </td>
-    <td align="right" valign="top">
-      <a href="https://github.com/kushaljk11/JK-Gym">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>05</h3>
-    </td>
-    <td valign="top">
-      <h3>Personal Portfolio</h3>
-      <p>My little corner of the internet.</p>
-      <p>A digital space documenting my work,
-      capabilities, and journey as a developer.</p>
-      <code>Next.js</code>
-      <code>TypeScript</code>
-    </td>
-    <td align="right" valign="top">
-      <a href="https://kushaljamarkattel.com.np">Explore ↗</a>
-    </td>
-  </tr>
-</table>
-
-<br />
-
----
-
-<sub>03 / ENGINEERING TOOLKIT</sub>
-
-## Tools change. Fundamentals stay.
-
-<details open>
-<summary><b>01 — Interfaces & Experiences</b></summary>
-<br />
-
-Building responsive, accessible, and intuitive user interfaces.
-
-`React` `Next.js` `TypeScript` `Tailwind CSS`
-
-</details>
+<br/>
 
 <details>
-<summary><b>02 — Systems & Architecture</b></summary>
-<br />
+<summary><b>Explore my development approach ↗</b></summary>
 
-Developing application logic, server-side systems,
-and structured API integrations.
+<br/>
 
-`Node.js` `Express.js` `REST APIs`
-
-</details>
-
-<details>
-<summary><b>03 — Data & Persistence</b></summary>
-<br />
-
-Working with relational and non-relational databases
-to structure and manage application data.
-
-`PostgreSQL` `MongoDB` `MySQL`
+| Design | Engineering |
+| :--- | :--- |
+| User-centered thinking | Clean architecture |
+| Visual hierarchy | Modular components |
+| Responsive interfaces | Structured REST APIs |
+| Interaction design | Database optimization |
+| Design consistency | Maintainable code |
 
 </details>
 
-<details>
-<summary><b>04 — Workflow & Design</b></summary>
-<br />
-
-Connecting design thinking with practical
-software development workflows.
-
-`Git` `Docker` `Figma` `Postman`
-
-</details>
-
-<br />
-
----
-
-<sub>04 / DEVELOPMENT PHILOSOPHY</sub>
-
-## How I approach building.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>01.</h3>
-      <b>Understand.</b>
-      <p>Start with the problem, not the technology.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>02.</h3>
-      <b>Build.</b>
-      <p>Keep the architecture clean and the experience simple.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>03.</h3>
-      <b>Refine.</b>
-      <p>Question assumptions, learn, and continuously improve.</p>
-    </td>
-  </tr>
-</table>
-
-<br />
-
----
-
-<sub>05 / THE NEXT CHAPTER</sub>
-
-## Good things start with a conversation.
-
-Currently open to internships, junior developer opportunities,
-meaningful projects, and open-source collaboration.
-
-Whether you have an interesting problem, an ambitious idea,
-or simply want to talk about technology — my inbox is open.
-
-<table width="100%">
-  <tr>
-    <td>
-      <b>Portfolio</b>
-    </td>
-    <td>
-      <a href="https://kushaljamarkattel.com.np">
-        kushaljamarkattel.com.np ↗
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>LinkedIn</b>
-    </td>
-    <td>
-      <a href="https://www.linkedin.com/in/kushal-jamarkattel-72639a330/">
-        Let's connect ↗
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>Email</b>
-    </td>
-    <td>
-      <a href="mailto:kushal@kushaljamarkattel.com.np">
-        kushal@kushaljamarkattel.com.np ↗
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br />
+<br/>
 
 ---
 
 <div align="center">
-  <sub>DESIGNED WITH INTENTION. BUILT WITH PURPOSE.</sub>
-  <br />
-  <sub>KUSHAL JAMARKATTEL — NEPAL</sub>
-  <br /><br />
-  <b>KJ.</b>
+
+<sub>05 — WHAT'S NEXT</sub>
+
+## Let's build something meaningful.
+
+Available for internships, junior developer roles  
+and open-source collaborations.
+
+<br/>
+
+[**Get in touch ↗**](mailto:kushal@kushaljamarkattel.com.np)
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=12&duration=4500&pause=2000&color=8B949E&center=true&vCenter=true&width=400&height=30&lines=DESIGNED+WITH+INTENTION.;BUILT+WITH+PURPOSE.;ALWAYS+IN+PROGRESS." alt="Designed with intention. Built with purpose." />
+
+<sub>© KUSHAL JAMARKATTEL · DESIGNED IN NEPAL</sub>
+
 </div>
