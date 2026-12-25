@@ -1,9 +1,22 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Kushal Jamarkattel, full-stack developer and UI/UX designer. An interface changes from wireframe to finished product.">
-</picture>
+# Kushal Jamarkattel
 
-I design the interface, then build the system behind it. Based in Nepal and open to internships, junior developer roles and collaborations.
+**Full-stack developer and UI/UX designer · Nepal**
+
+I design the interface, then build the system behind it.
+
+```text
+WIREFRAME                      PRODUCTION
+┌────────────────────┐         ┌────────────────────┐
+│ [logo]      ──  ── │         │ EasyKotha    Login │
+│                    │         │                    │
+│ [ heading ]        │  --->   │ Find your room     │
+│ [ search field ]   │         │ Itahari   [Search] │
+│                    │         │                    │
+│ [img] [img] [img]  │         │ Room  Flat  Studio │
+└────────────────────┘         └────────────────────┘
+```
+
+**Open to** internships, junior developer roles and collaborations.
 
 **[Portfolio](https://kushaljamarkattel.com.np)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kushal-jamarkattel-72639a330/)** &nbsp;·&nbsp; **[Email](mailto:kushal@kushaljamarkattel.com.np)**
 
@@ -25,7 +38,7 @@ HaatBazar is a marketplace that connects farmers with local markets.<br>
 [JK Gym](https://github.com/kushaljk11/JK-Gym) is a desktop application for managing regular and premium members.<br>
 <sub>Java · Swing</sub>
 
-## From wireframe to production
+## How I build
 
 | Stage | What I work with |
 | :-- | :-- |
