@@ -1,55 +1,81 @@
-# Kushal Jamarkattel
+<div align="center">
 
-**Full-stack developer and UI/UX designer · Nepal**
+<h1>Kushal Jamarkattel</h1>
 
-I design the interface, then build the system behind it.
+**Full-Stack Developer & UI/UX Designer**
 
-```text
-WIREFRAME                      PRODUCTION
-┌────────────────────┐         ┌────────────────────┐
-│ [logo]      ──  ── │         │ EasyKotha    Login │
-│                    │         │                    │
-│ [ heading ]        │  --->   │ Find your room     │
-│ [ search field ]   │         │ Itahari   [Search] │
-│                    │         │                    │
-│ [img] [img] [img]  │         │ Room  Flat  Studio │
-└────────────────────┘         └────────────────────┘
-```
+Designing and building web applications, from first wireframe to production.
 
-**Open to** internships, junior developer roles and collaborations.
+[Portfolio](https://kushaljamarkattel.com.np) &nbsp;&nbsp;•&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/kushal-jamarkattel-72639a330/) &nbsp;&nbsp;•&nbsp;&nbsp; [Email](mailto:kushal@kushaljamarkattel.com.np)
 
-**[Portfolio](https://kushaljamarkattel.com.np)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kushal-jamarkattel-72639a330/)** &nbsp;·&nbsp; **[Email](mailto:kushal@kushaljamarkattel.com.np)**
+</div>
 
-## Problems I've worked on
+<br>
 
-**Finding a room without a middleman**<br>
-[EasyKotha](https://easykotha.vercel.app/) is a rental platform that connects tenants directly with room owners across Nepal.<br>
-<sub>TypeScript · React · Node.js · Express · PostgreSQL</sub>
+### Featured Projects
 
-**Splitting a bill fairly**<br>
-[BaadFaad](https://baadfaad.vercel.app/) scans receipts, calculates each person's share and helps groups settle up.<br>
-<sub>React · Node.js · Express · MongoDB</sub>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Getting farm produce to local buyers**<br>
-HaatBazar is a marketplace that connects farmers with local markets.<br>
-<sub>React · Node.js · Express · MongoDB</sub>
+**[EasyKotha](https://easykotha.vercel.app/)**
 
-**Keeping gym memberships organised**<br>
-[JK Gym](https://github.com/kushaljk11/JK-Gym) is a desktop application for managing regular and premium members.<br>
-<sub>Java · Swing</sub>
+Room rental platform connecting tenants directly with owners across Nepal.
 
-## How I build
+<sub>TypeScript • React • Node.js • Express • PostgreSQL</sub>
 
-| Stage | What I work with |
-| :-- | :-- |
-| **Design** | Figma, wireframes, UI/UX design |
-| **Interface** | TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Shopify |
-| **Logic** | Node.js, Express, Python, Java, .NET |
-| **Data** | PostgreSQL, MongoDB, MySQL, Jupyter |
-| **Delivery** | Git, GitHub, Docker, Postman, Vercel |
+</td>
+<td width="50%" valign="top">
 
-## Live websites
+**[BaadFaad](https://baadfaad.vercel.app/)**
 
-[Udaan Tech Solution](https://udaantechsolution.com/) · [Gym Udaan](https://www.gymudaan.com/) · [Riwaaj Event](https://www.riwaajevent.com/) · [Unique Dental House](https://uniquedentalhouse.vercel.app/) · [Planet Infosys](https://planetinfosys.vercel.app/)
+Bill-splitting app with receipt scanning and fair-share calculation.
 
-**[Explore all repositories](https://github.com/kushaljk11?tab=repositories)**
+<sub>React • Node.js • Express • MongoDB</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**HaatBazar**
+
+Marketplace connecting farmers with local markets.
+
+<sub>React • Node.js • Express • MongoDB</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[JK Gym](https://github.com/kushaljk11/JK-Gym)**
+
+Desktop application for managing regular and premium gym members.
+
+<sub>Java • Swing</sub>
+
+</td>
+</tr>
+</table>
+
+### Client & Business Websites
+
+[Udaan Tech Solution](https://udaantechsolution.com/) &nbsp;•&nbsp; [Gym Udaan](https://www.gymudaan.com/) &nbsp;•&nbsp; [Riwaaj Event](https://www.riwaajevent.com/) &nbsp;•&nbsp; [Unique Dental House](https://uniquedentalhouse.vercel.app/) &nbsp;•&nbsp; [Planet Infosys](https://planetinfosys.vercel.app/)
+
+### Tech Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,vite,tailwind,nodejs,express,dotnet,postgres,mongodb,mysql,figma,git,github,docker,postman,vercel&theme=dark&perline=10">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,vite,tailwind,nodejs,express,dotnet,postgres,mongodb,mysql,figma,git,github,docker,postman,vercel&theme=light&perline=10" alt="TypeScript, JavaScript, Python, Java, React, Next.js, Vite, Tailwind CSS, Node.js, Express, .NET, PostgreSQL, MongoDB, MySQL, Figma, Git, GitHub, Docker, Postman, Vercel">
+</picture>
+
+Also working with **Shopify** and **Jupyter**.
+
+<br>
+
+<div align="center">
+
+**Open to internships, junior developer roles and collaborations**
+
+[Get in touch](mailto:kushal@kushaljamarkattel.com.np) &nbsp;&nbsp;•&nbsp;&nbsp; [View all repositories](https://github.com/kushaljk11?tab=repositories)
+
+</div>
