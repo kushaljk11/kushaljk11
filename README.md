@@ -1,114 +1,36 @@
+# Kushal Jamarkattel
 
-<!-- Personal identity -->
+**Full-stack developer and UI/UX designer based in Nepal**
 
-<sub>Full-stack engineering · UI/UX design · Nepal</sub>
-
-# Hey, I'm Kushal Jamarkattel.
-
-### Design-minded. Engineering-driven.
-
-I build full-stack applications and thoughtful digital experiences,
-from the first wireframe to production.
-
-[**Portfolio ↗**](https://kushaljamarkattel.com.np)
-&nbsp; · &nbsp;
-[**LinkedIn ↗**](https://www.linkedin.com/in/kushal-jamarkattel-72639a330/)
-&nbsp; · &nbsp;
-[**Email ↗**](mailto:kushal@kushaljamarkattel.com.np)
-
----
-
-## 01. Technology stack
-
-**Interface & design**
-
-<img src="https://skillicons.dev/icons?i=figma,react,nextjs,ts,tailwind&theme=dark" height="42" alt="Figma, React, Next.js, TypeScript, Tailwind CSS"/>
-
-**Backend & infrastructure**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql&theme=dark" height="42" alt="Node.js, Express, PostgreSQL, MongoDB, MySQL"/>
-
-**Development & delivery**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&theme=dark" height="42" alt="Git, GitHub, Docker, Postman, Vercel"/>
-
----
-
-## 02. Selected work
-
-<sub>Websites & digital experiences</sub>
-
-**01. [Udaan Tech Solution ↗](https://udaantechsolution.com/)**  
-Technology and business website.
-
-**02. [Gym Udaan ↗](https://www.gymudaan.com/)**  
-Fitness and wellness website.
-
-**03. [Riwaaj Event ↗](https://www.riwaajevent.com/)**  
-Events and digital experiences.
-
-**04. [Unique Dental House ↗](https://uniquedentalhouse.vercel.app/)**  
-Healthcare and dental services website.
-
-**05. [Planet Infosys ↗](https://planetinfosys.vercel.app/)**  
-Information technology website.
-
-**06. [Rubina & Chharmendeo ↗](https://rubina-and-chharmendeo.vercel.app/)**  
-Personalized web experience.
-
----
-
-<sub>Full-stack applications & systems</sub>
-
-**07. [BaadFaad ↗](https://baadfaad.vercel.app/)**  
-Shared expenses, made simple.  
-`MongoDB` `Express` `React` `Node.js`
-
-**08. [EasyKotha ↗](https://easykotha.vercel.app/)**  
-A digital space for conversations.  
-`PostgreSQL` `Express` `React` `Node.js` `TypeScript`
-
-**09. [HaatBazar ↗](https://haatbazar.vercel.app/)**  
-Connecting farmers with local markets.  
-`MongoDB` `Express` `React` `Node.js`
-
-**10. [JK Gym ↗](https://github.com/kushaljk11/JK-Gym)**  
-Gym management system.  
-`React` `Node.js` `MySQL`
-
-[Explore all repositories →](https://github.com/kushaljk11?tab=repositories)
-
----
-
-## 03. Beyond the code
-
-<details>
-<summary><b>My approach to development</b></summary>
-
-- Design — intuitive interfaces and thoughtful interactions.
-- Frontend — responsive, reusable and maintainable components.
-- Backend — structured APIs and scalable application logic.
-- Data — efficient database architecture.
-- Delivery — continuous improvement and reliable deployment.
-
-</details>
-
-<details>
-<summary><b>What I'm interested in</b></summary>
-
-- Full-stack product development.
-- Design systems and interaction design.
-- Software architecture.
-- Open-source collaboration.
-
-</details>
-
----
-
-**Good design. Clean code. Meaningful products.**
-
+I design and build web applications end to end, from the first wireframe to production.
 Open to internships, junior developer roles and collaborations.
 
-[Let's work together ↗](mailto:kushal@kushaljamarkattel.com.np)
+[Portfolio](https://kushaljamarkattel.com.np) · [LinkedIn](https://www.linkedin.com/in/kushal-jamarkattel-72639a330/) · [Email](mailto:kushal@kushaljamarkattel.com.np)
 
-<sub>Designed with intention, engineered with purpose.</sub>
+## Applications
+
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| [**EasyKotha**](https://easykotha.vercel.app/) | Room rental platform connecting tenants directly with owners across Nepal | TypeScript, React, Node.js, Express, PostgreSQL |
+| [**BaadFaad**](https://baadfaad.vercel.app/) | Bill splitting with receipt scanning, fair shares and settling up | React, Node.js, Express, MongoDB |
+| **HaatBazar** | Marketplace connecting farmers with local markets | React, Node.js, Express, MongoDB |
+| [**JK Gym**](https://github.com/kushaljk11/JK-Gym) | Desktop app for managing regular and premium gym members | Java, Swing |
+
+## Websites
+
+| Project | Description |
+| :-- | :-- |
+| [**Udaan Tech Solution**](https://udaantechsolution.com/) | Technology company website |
+| [**Gym Udaan**](https://www.gymudaan.com/) | Fitness and wellness website |
+| [**Riwaaj Event**](https://www.riwaajevent.com/) | Event company website |
+| [**Unique Dental House**](https://uniquedentalhouse.vercel.app/) | Dental clinic website |
+| [**Planet Infosys**](https://planetinfosys.vercel.app/) | IT company website |
+
+[View all repositories](https://github.com/kushaljk11?tab=repositories)
+
+## Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,postgres,mongodb,mysql,docker,git,figma&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,postgres,mongodb,mysql,docker,git,figma&theme=light" height="40" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, MongoDB, MySQL, Docker, Git, Figma">
+</picture>
