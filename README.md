@@ -63,12 +63,37 @@ Desktop application for managing regular and premium gym members.
 
 ### Tech Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,vite,tailwind,nodejs,express,dotnet,postgres,mongodb,mysql,figma,git,github,docker,postman,vercel&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,vite,tailwind,nodejs,express,dotnet,postgres,mongodb,mysql,figma,git,github,docker,postman,vercel&theme=light&perline=10" alt="TypeScript, JavaScript, Python, Java, React, Next.js, Vite, Tailwind CSS, Node.js, Express, .NET, PostgreSQL, MongoDB, MySQL, Figma, Git, GitHub, Docker, Postman, Vercel">
-</picture>
+**Languages**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white)
 
-Also working with **Shopify** and **Jupyter**.
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-24292f?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-24292f?style=flat-square&logo=tailwindcss&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-24292f?style=flat-square&logo=shopify&logoColor=white)
+
+**Backend**<br>
+![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-24292f?style=flat-square&logo=express&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-24292f?style=flat-square&logo=dotnet&logoColor=white)
+
+**Databases**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-24292f?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-24292f?style=flat-square&logo=mysql&logoColor=white)
+
+**Design & Tools**<br>
+![Figma](https://img.shields.io/badge/Figma-24292f?style=flat-square&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-24292f?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-24292f?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-24292f?style=flat-square&logo=vercel&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-24292f?style=flat-square&logo=jupyter&logoColor=white)
 
 <br>
 
