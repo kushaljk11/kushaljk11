@@ -66,12 +66,12 @@ Desktop application for managing regular and premium gym members.
 **Languages**<br>
 ![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-24292f?style=flat-square&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+<!-- ![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white) -->
 ![Java](https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white)
 
 **Frontend**<br>
 ![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white)
+<!-- ![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white) -->
 ![Vite](https://img.shields.io/badge/Vite-24292f?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-24292f?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-24292f?style=flat-square&logo=shopify&logoColor=white)
@@ -79,7 +79,7 @@ Desktop application for managing regular and premium gym members.
 **Backend**<br>
 ![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-24292f?style=flat-square&logo=express&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-24292f?style=flat-square&logo=dotnet&logoColor=white)
+<!-- ![.NET](https://img.shields.io/badge/.NET-24292f?style=flat-square&logo=dotnet&logoColor=white) -->
 
 **Databases**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white)
